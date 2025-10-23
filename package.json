@@ -1,0 +1,32 @@
+{
+    "name": "diswhatsticker-bot",
+    "version": "1.0.0",
+    "description": "Bot que processa imagens, GIFs e vídeos enviados para o Discord e renvia no formato de figurinha para o WhatsApp",
+    "main": "dist/index.js",
+    "type": "commonjs",
+    "scripts": {
+        "build": "tsc",
+        "start": "node dist/index.js",
+        "dev": "ts-node-dev --respawn --transpile-only src/index.ts"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "@ffmpeg-installer/ffmpeg": "^1.1.0",
+        "discord.js": "^14.15.3",
+        "dotenv": "^16.4.5",
+        "fluent-ffmpeg": "^2.1.3",
+        "node-fetch": "^3.3.2",
+        "qrcode-terminal": "^0.12.0",
+        "sharp": "^0.34.4",
+        "whatsapp-web.js": "^1.24.0"
+    },
+    "devDependencies": {
+        "@types/fluent-ffmpeg": "^2.1.24",
+        "@types/node": "^20.14.9",
+        "@types/qrcode-terminal": "^0.12.2",
+        "ts-node-dev": "^2.0.0",
+        "typescript": "^5.5.2"
+    }
+}

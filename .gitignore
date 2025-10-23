@@ -1,0 +1,18 @@
+## Dependências
+/node_modules
+
+## Arquivos de build 
+/dist
+
+## Arquivo de senhas
+.env
+
+## Pasta de sessão do WhatsApp
+/session
+
+## Arquivos temporários
+*.webp
+*.gif
+*.mp4
+/.wwebjs_cache
+/auth
